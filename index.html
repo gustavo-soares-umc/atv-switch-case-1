@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atividade Switch Case</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        padding: 20px;
+        line-height: 1.6;
+      }
+      section {
+        border: 1px solid #ccc;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+      }
+      h2 {
+        margin-top: 0;
+        color: #333;
+      }
+      button {
+        cursor: pointer;
+        padding: 5px 15px;
+      }
+      .resultado {
+        font-weight: bold;
+        margin-top: 10px;
+        color: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Atividade - Switch Case</h1>
+
+    <section>
+      <h2>1. Estilo de Filme Favorito</h2>
+      <p>1-Ação | 2-Comédia | 3-Drama | 4-Terror | 5-Ficção | 6-Romance</p>
+      <input type="number" id="inputFilme" placeholder="Digite o número" />
+      <button onclick="escolherFilme()">Selecionar</button>
+      <p id="resFilme" class="resultado"></p>
+    </section>
+
+    <section>
+      <h2>2. Gênero Musical Preferido</h2>
+      <p>1-Rock | 2-Pop | 3-Hip Hop | 4-Eletrônica | 5-Jazz | 6-Clássica</p>
+      <input type="number" id="inputMusica" placeholder="Digite o número" />
+      <button onclick="escolherMusica()">Selecionar</button>
+      <p id="resMusica" class="resultado"></p>
+    </section>
+
+    <section>
+      <h2>3. Seleção de Tema (Esportes)</h2>
+      <p>1-Futebol | 2-Basquete | 3-Natação</p>
+      <input type="number" id="inputTema" placeholder="Digite o número" />
+      <button onclick="escolherTema()">Selecionar</button>
+      <p id="resTema" class="resultado"></p>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
